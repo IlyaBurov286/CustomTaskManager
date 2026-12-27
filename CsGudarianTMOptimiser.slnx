@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="CsGudarianTMOptimiser/CsGudarianTMOptimiser.csproj" />
+  <Project Path="TMWinForms/TMWinForms.csproj" Id="daa269c9-2f67-4c18-b84b-a638eb0d0d86" />
+</Solution>
